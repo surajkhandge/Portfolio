@@ -1,0 +1,284 @@
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+  &:hover {
+    transform: translateY(-8px);
+    border-color: rgba(139, 92, 246, 0.4);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.8), 0 0 30px rgba(139, 92, 246, 0.3);
+
+    .mockup-container .ui-frame {
+      transform: scale(1.03);
+    }
+  }
+
+  &.featured-card {
+    border-color: rgba(59, 130, 246, 0.4);
+    background: rgba(10, 18, 40, 0.9);
+    box-shadow: 0 15px 35px -10px rgba(59, 130, 246, 0.25);
+  }
+}
+
+.mockup-container {
+  height: 200px;
+  position: relative;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+
+  .featured-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-purple) 100%);
+    color: #FFFFFF;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.3rem 0.7rem;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    z-index: 5;
+  }
+}
+
+.abstract-ui {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ui-frame {
+  width: 90%;
+  height: 130px;
+  background: #050B1A;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.4s ease;
+
+  .ui-bar {
+    height: 22px;
+    background: #030712;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    gap: 8px;
+
+    .ui-dots {
+      display: flex;
+      gap: 4px;
+
+      span {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #475569;
+      }
+    }
+
+    .ui-url {
+      font-size: 0.65rem;
+      color: #64748B;
+      font-family: var(--font-code);
+    }
+
+    &.win-bar {
+      justify-content: space-between;
+
+      .win-title {
+        font-size: 0.65rem;
+        color: #94A3B8;
+      }
+
+      .win-controls {
+        display: flex;
+        gap: 4px;
+
+        span {
+          width: 6px;
+          height: 6px;
+          border-radius: 50%;
+          background: #475569;
+        }
+      }
+    }
+  }
+
+  .ui-content {
+    flex: 1;
+    padding: 8px;
+  }
+}
+
+/* Dashboard Mockup Details */
+.dashboard-grid {
+  display: flex;
+  gap: 8px;
+  height: 100%;
+
+  .sidebar-stub {
+    width: 25%;
+    background: rgba(59, 130, 246, 0.1);
+    border-radius: 4px;
+  }
+
+  .main-stub {
+    flex: 1;
+
+    .kanban-cols {
+      display: flex;
+      gap: 6px;
+      height: 100%;
+
+      .col-stub {
+        flex: 1;
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 4px;
+        padding: 4px;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+
+        .card-stub {
+          height: 16px;
+          background: rgba(255, 255, 255, 0.08);
+          border-radius: 3px;
+
+          &.active {
+            background: rgba(139, 92, 246, 0.3);
+            border: 1px solid rgba(139, 92, 246, 0.5);
+          }
+        }
+      }
+    }
+  }
+}
+
+/* Portal Mockup */
+.portal-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+
+  .hero-banner-stub {
+    height: 35px;
+    background: rgba(16, 185, 129, 0.15);
+    border-radius: 4px;
+  }
+
+  .farm-cards-stub {
+    display: flex;
+    gap: 6px;
+    flex: 1;
+
+    .farm-stub {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 4px;
+    }
+  }
+}
+
+/* Desktop CRM Mockup */
+.desktop-layout {
+  height: 100%;
+
+  .table-stub {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    height: 100%;
+
+    .row-stub {
+      height: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 3px;
+
+      &.header-row {
+        background: rgba(236, 72, 153, 0.2);
+      }
+    }
+  }
+}
+
+.card-body {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  .category-tag {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--accent-blue-light);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.35rem;
+  }
+
+  .project-title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+  }
+
+  .project-tagline {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin-bottom: 1.25rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .tech-tags {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+
+    .tech-badge {
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+
+      &.more {
+        color: var(--accent-purple-light);
+      }
+    }
+  }
+
+  .card-action {
+    margin-top: auto;
+
+    .view-btn {
+      width: 100%;
+      padding: 0.65rem;
+      font-size: 0.88rem;
+    }
+  }
+}

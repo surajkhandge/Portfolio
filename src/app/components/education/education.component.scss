@@ -1,0 +1,81 @@
+.education-section {
+  padding: 5rem 0;
+  position: relative;
+}
+
+.education-card-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.edu-card {
+  padding: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+
+  @media (max-width: 576px) {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.75rem;
+    gap: 1.25rem;
+  }
+
+  .edu-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    background: rgba(139, 92, 246, 0.15);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-purple-light);
+    flex-shrink: 0;
+
+    svg {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  .edu-info {
+    flex: 1;
+
+    .edu-year {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent-blue-light);
+      letter-spacing: 0.08em;
+      margin-bottom: 0.25rem;
+    }
+
+    .edu-degree {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 0.35rem;
+
+      @media (max-width: 576px) {
+        font-size: 1.25rem;
+      }
+    }
+
+    .edu-institution {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.85rem;
+    }
+
+    .score-pill {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent-emerald);
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      padding: 0.3rem 0.8rem;
+      border-radius: 9999px;
+    }
+  }
+}
