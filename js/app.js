@@ -130,69 +130,106 @@ function initMobileDrawer() {
    5. PROJECT CASE STUDY MODALS DATA & TRIGGER
 ------------------------------------------------ */
 const projectsData = {
-  taskflow: {
-    id: 'taskflow',
-    title: 'TaskFlow',
-    subtitle: 'Task Management System',
-    description: 'TaskFlow is a task management application developed using ASP.NET Core Web API and Angular to manage tasks, users, priorities and statuses. The application follows a structured architecture with separation of responsibilities between the API, business logic and data access layers.',
-    technologies: ['ASP.NET Core Web API', 'C#', 'Entity Framework Core', 'SQL Server', 'Angular', 'Angular Material', 'TypeScript'],
+  gstagroconnect: {
+    id: 'gstagroconnect',
+    title: 'GSTAgroConnect',
+    subtitle: 'AgroTourism Platform',
+    role: 'Team Lead',
+    description: 'An AgroTourism platform containing Visitor and FarmOwner modules for farmhouse search, listings, booking management, and related functionality.',
+    technologies: ['C#', 'ASP.NET Core', 'Entity Framework Core', 'SQL Server', 'Angular', 'REST API', 'Bootstrap', 'jQuery', 'AJAX'],
     features: [
-      'Task CRUD operations',
-      'User and task management',
-      'Priority and status management',
-      'RESTful Web APIs',
-      'Entity Framework Core Code First',
-      'Angular Material UI',
-      'Reactive Forms',
-      'API integration',
-      'DTO-based request and response models',
-      'Dependency Injection',
-      'Repository Pattern',
-      'SQL Server database'
+      'Farmhouse search',
+      'Farmhouse listings',
+      'Farmhouse details',
+      'Wishlist',
+      'Booking management',
+      'Room selection',
+      'Activities',
+      'Food services',
+      'Guest details',
+      'Booking summary',
+      'Payment-related functionality'
     ],
-    contribution: 'Worked on API development, database integration, CRUD functionality, Angular UI development, API integration, validation and application-level architecture.'
+    contribution: 'Developed Visitor and FarmOwner modules. Developed and integrated RESTful Web APIs. Implemented CRUD operations using ASP.NET Core Web API and Entity Framework Core. Used LINQ, DTOs and SQL Server for database operations. Implemented booking workflows and business validations. Implemented exception handling, dependency injection and repository pattern. Integrated Angular frontend with RESTful APIs. Worked on responsive UI using Angular, HTML5, CSS3, Bootstrap, JavaScript, jQuery and AJAX. Performed debugging, API testing, SQL query optimization and defect fixing.'
   },
-  agrotourism: {
-    id: 'agrotourism',
-    title: 'AgroTourism Portal',
-    subtitle: 'Tourism Management System',
-    description: 'AgroTourism is a tourism management application developed using ASP.NET MVC for managing farms, visitors, bookings and FarmOwner-related operations. The application uses SQL Server and ADO.NET for database-driven functionality.',
+  gstexamengine: {
+    id: 'gstexamengine',
+    title: 'GSTExamEngine',
+    subtitle: 'Test Management System',
+    role: 'Team Member',
+    description: 'A Test Management System for different types of assessments including psychological tests, aptitude tests, IQ tests, and personality-based assessments.',
     technologies: ['ASP.NET MVC', 'C#', 'ADO.NET', 'SQL Server', 'HTML5', 'CSS3', 'Bootstrap', 'JavaScript', 'jQuery', 'AJAX'],
     features: [
-      'Farm listing',
-      'Farm search',
-      'Visitor-related functionality',
-      'Booking management',
-      'FarmOwner module',
-      'CRUD operations',
-      'SQL Server Stored Procedures',
-      'Responsive Razor Views',
-      'AJAX-based operations',
-      'Client-side validation',
-      'Server-side validation',
-      'Error handling'
+      'Psychological tests',
+      'Aptitude tests',
+      'IQ tests',
+      'Personality-based assessments',
+      'Test selection',
+      'Question navigation',
+      'Timer handling',
+      'Answer submission',
+      'Test completion',
+      'Result management',
+      'Score and percentage calculation/display',
+      'Section-wise performance',
+      'Assessment reports',
+      'Test history',
+      'Search and filtering'
     ],
-    contribution: 'Worked on MVC-based application development, database operations using ADO.NET, SQL Server Stored Procedures, UI development, AJAX functionality, validation, debugging and module-level enhancements.'
+    contribution: 'Developed User Test Management module. Implemented test workflows. Implemented result and test history functionality. Developed search and filtering. Performed CRUD operations, database integration, validation, exception handling and debugging.'
   },
-  gstcrmtrainer: {
-    id: 'gstcrmtrainer',
-    title: 'GSTCRMTrainer',
-    subtitle: 'Desktop CRM Application',
-    description: 'GSTCRMTrainer is a Windows Forms based CRM application developed using C#, ADO.NET and SQL Server for managing student-related information and notification functionality.',
-    technologies: ['C#', 'Windows Forms', 'ADO.NET', 'SQL Server'],
+  gstsoullink: {
+    id: 'gstsoullink',
+    title: 'GSTSoulLink',
+    subtitle: 'Matrimony & Matchmaking',
+    role: 'Team Member',
+    description: 'A matrimony and matchmaking web application for user registration, profile management, partner search, and matching functionality.',
+    technologies: ['ASP.NET MVC', 'C#', 'ADO.NET', 'SQL Server', 'HTML5', 'CSS3', 'Bootstrap', 'JavaScript', 'jQuery', 'AJAX'],
     features: [
-      'Student management',
-      'Notification management',
-      'CRUD operations',
-      'Search functionality',
+      'User registration',
+      'Login',
+      'Profile management',
+      'Partner search',
+      'Matchmaking',
+      'Communication',
+      'OTP verification',
+      'Forgot password',
+      'Password reset',
+      'Multi-step profile creation',
+      'Partner preferences',
+      'Profile gallery',
+      'Interests',
+      'Basic search',
+      'Advanced search',
+      'Matching functionality'
+    ],
+    contribution: 'Developed matrimony workflows. Implemented authentication workflows. Developed profile and partner preference functionality. Implemented CRUD operations and database functionality. Worked with SQL Server and Stored Procedures. Developed responsive interfaces. Performed validation, exception handling, debugging and defect fixing.'
+  },
+  gstvisitflow: {
+    id: 'gstvisitflow',
+    title: 'GSTVisitFlow',
+    subtitle: 'Visitor Management System',
+    role: 'Team Member',
+    description: 'A desktop-based Visitor Management System for visitor registration, appointment management, approval, check-in, and reporting.',
+    technologies: ['C#', 'WinForms', 'ADO.NET', 'SQL Server'],
+    features: [
+      'Receptionist module',
+      'Administrator module',
+      'Admin module',
+      'Visitor registration',
+      'Appointment management',
+      'Approval',
+      'Rejection',
+      'Check-in',
+      'Cancellation',
+      'Dashboard',
+      'Calendar',
+      'Search',
       'Filtering',
       'Reporting',
-      'Data validation',
-      'Parameterized SQL queries',
-      'Exception handling',
-      'Reusable WinForms components'
+      'Visitor tracking'
     ],
-    contribution: 'Worked on Windows Forms UI development, database operations using ADO.NET, CRUD functionality, SQL queries, validation, search/filter functionality and debugging.'
+    contribution: 'Developed desktop functionality using C# and WinForms. Implemented visitor registration and appointment workflows. Implemented CRUD operations and database integration. Added validation and exception handling. Developed reusable WinForms components. Worked on debugging and application maintenance.'
   }
 };
 
@@ -203,6 +240,7 @@ function openProjectModal(projectId) {
   const modalTitle = document.getElementById('projectModalTitle');
   const modalSub = document.getElementById('projectModalSub');
   const modalDesc = document.getElementById('projectModalDesc');
+  const modalRole = document.getElementById('projectModalRole');
   const modalTech = document.getElementById('projectModalTech');
   const modalFeatures = document.getElementById('projectModalFeatures');
   const modalContribution = document.getElementById('projectModalContribution');
@@ -210,6 +248,7 @@ function openProjectModal(projectId) {
   if (modalTitle) modalTitle.textContent = project.title;
   if (modalSub) modalSub.textContent = project.subtitle;
   if (modalDesc) modalDesc.textContent = project.description;
+  if (modalRole) modalRole.textContent = project.role;
 
   if (modalTech) {
     modalTech.innerHTML = project.technologies.map(t => 
